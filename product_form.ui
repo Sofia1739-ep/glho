@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ProductForm</class>
+ <widget class="QDialog" name="ProductForm">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>380</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Товар</string>
+  </property>
+  <layout class="QFormLayout" name="formLayout">
+   <item row="0" column="0">
+    <widget class="QLabel" name="lbl_name">
+     <property name="text">
+      <string>Название:</string>
+     </property>
+    </widget>
+   </item>
+   <item row="0" column="1">
+    <widget class="QLineEdit" name="name"/>
+   </item>
+   <item row="1" column="0">
+    <widget class="QLabel" name="lbl_category">
+     <property name="text">
+      <string>Категория:</string>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="1">
+    <widget class="QLineEdit" name="category"/>
+   </item>
+   <item row="2" column="0">
+    <widget class="QLabel" name="lbl_supplier">
+     <property name="text">
+      <string>Поставщик:</string>
+     </property>
+    </widget>
+   </item>
+   <item row="2" column="1">
+    <widget class="QLineEdit" name="supplier"/>
+   </item>
+   <item row="3" column="0">
+    <widget class="QLabel" name="lbl_description">
+     <property name="text">
+      <string>Описание:</string>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="1">
+    <widget class="QLineEdit" name="description"/>
+   </item>
+   <item row="4" column="0">
+    <widget class="QLabel" name="lbl_price">
+     <property name="text">
+      <string>Цена:</string>
+     </property>
+    </widget>
+   </item>
+   <item row="4" column="1">
+    <widget class="QLineEdit" name="price"/>
+   </item>
+   <item row="5" column="0">
+    <widget class="QLabel" name="lbl_quantity">
+     <property name="text">
+      <string>Кол-во:</string>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="1">
+    <widget class="QLineEdit" name="quantity"/>
+   </item>
+   <item row="6" column="0">
+    <widget class="QLabel" name="lbl_discount">
+     <property name="text">
+      <string>Скидка %:</string>
+     </property>
+    </widget>
+   </item>
+   <item row="6" column="1">
+    <widget class="QLineEdit" name="discount"/>
+   </item>
+   <item row="7" column="0">
+    <widget class="QPushButton" name="btn_img">
+     <property name="text">
+      <string>Выбрать фото</string>
+     </property>
+    </widget>
+   </item>
+   <item row="7" column="1">
+    <widget class="QLabel" name="lbl_img">
+     <property name="text">
+      <string>Не выбрано</string>
+     </property>
+    </widget>
+   </item>
+   <item row="8" column="0" colspan="2">
+    <widget class="QPushButton" name="btn_save">
+     <property name="text">
+      <string>Сохранить</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
